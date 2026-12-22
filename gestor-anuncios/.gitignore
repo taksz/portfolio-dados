@@ -1,8 +1,0 @@
-__pycache__/
-*.pyc
-.pytest_cache/
-.venv/
-# Bancos gerados pelas execuções (coletas e demo simulado)
-*.db
-# Logs gerados pelas execuções
-*.log

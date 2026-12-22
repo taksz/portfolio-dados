@@ -170,7 +170,7 @@ python src/cli.py servir --host 0.0.0.0 --porta $PORT --limite 25 --somente-leit
 
 O servidor também responde `GET /healthz` (público, sem dados), que a hospedagem usa para saber se o app está de pé.
 
-Na demonstração pública, os preços e os alertas de exemplo são simulados e a coleta automática periódica não roda (um serviço grátis "dorme" quando ninguém acessa). A coleta real, o agendador e o botão **Coletar agora** funcionam rodando o projeto na sua máquina, como descrito acima. O plano grátis do Render apaga o disco a cada reinício, por isso a demonstração recria os dados simulados quando sobe. Para publicar, o procedimento é o mesmo do encurtador: **New > Blueprint** no Render, escolhendo este repositório.
+Na demonstração pública, os preços e os alertas de exemplo são simulados e a coleta automática periódica não roda (um serviço grátis "dorme" quando ninguém acessa). A coleta real, o agendador e o botão **Coletar agora** funcionam rodando o projeto na sua máquina, como descrito acima. O plano grátis do Render apaga o disco a cada reinício, por isso a demonstração recria os dados simulados quando sobe. Para publicar, use **New > Blueprint** no Render, escolhendo este repositório.
 
 ## Agendando com cron (Linux/macOS)
 

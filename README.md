@@ -16,7 +16,7 @@ Projetos de análise de dados, Python e SQL, feitos durante meus estudos de Ciê
 3. **[modelo-preditivo](https://github.com/taksz/modelo-preditivo)** — Classificação com pandas e scikit-learn sobre a base pública Bank Marketing (UCI): separação treino/teste estratificada, comparação com baseline, validação cruzada, análise de overfitting e remoção de vazamento de dados, tudo em um notebook Jupyter. *Repositório próprio.* [Ver repositório](https://github.com/taksz/modelo-preditivo) | [Ver notebook](https://github.com/taksz/modelo-preditivo/blob/main/notebooks/modelo_preditivo.ipynb).
 4. **[gastos-df](https://github.com/taksz/gastos-df)** — Site interativo "Para onde vai o dinheiro do DF": mostra quanto o Governo do Distrito Federal pagou de 2019 até hoje, por área, órgão e fornecedor, com busca, comparação ano a ano e tema claro e escuro. Um robô em Python baixa os arquivos oficiais de dados abertos (ZIP com CSV em latin-1), agrega em streaming, valida antes de gravar (tudo ou nada, com trava contra queda do total) e protege a privacidade: pessoas físicas, folha de pagamento e repasses entre órgãos aparecem só somados. A página é HTML, CSS e JavaScript puros, sem biblioteca de gráficos, e o GitHub Actions roda os testes e publica no GitHub Pages. *Repositório próprio.* [Ver repositório](https://github.com/taksz/gastos-df) | [Demonstração ao vivo](https://taksz.github.io/gastos-df/).
 
-Outros projetos meus, de automação e desenvolvimento web, ficam em repositórios próprios no [meu perfil](https://github.com/taksz).
+Outros projetos: [automação](https://github.com/taksz/projetos-automacao) e [sites](https://github.com/taksz/projetos-web).
 
 ## Sobre mim
 
